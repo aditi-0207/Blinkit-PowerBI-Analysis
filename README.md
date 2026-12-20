@@ -1,5 +1,9 @@
 # Blinkit Sales Analysis | Power BI Dashboard
 
+## Dashboard Preview
+
+![Blinkit Dashboard](Dashboard-Screenshots/background%20kpi.png)
+
 ## Project Overview
 
 An interactive sales analysis dashboard built using Microsoft Power BI to explore Blinkit's grocery sales data and evaluate business performance across product categories, outlet types, outlet sizes and locations.
