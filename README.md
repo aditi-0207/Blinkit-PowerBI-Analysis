@@ -3,13 +3,13 @@
 ## Dashboard Preview
 
 ### Full Dashboard Overview
-![Full Dashboard](Dashboard-Screenshots/Blinkit-Full-Dashboard.png)
+![Full Dashboard](Dashboard-Previews/Blinkit-Full-Dashboard.png)
 
 ### Interactive Dashboard – View 1
-![Filtered View 1](Dashboard-Screenshots/Blinkit-Filtered-View-1.png)
+![Filtered View 1](Dashboard-Previews/Blinkit-Filtered-View-1.png)
 
 ### Interactive Dashboard – View 2
-![Filtered View 2](Dashboard-Screenshots/Blinkit-Filtered-View-2.png)
+![Filtered View 2](Dashboard-Previews/Blinkit-Filtered-View-2.png)
 
 ## Project Overview
 
