@@ -2,7 +2,14 @@
 
 ## Dashboard Preview
 
-![Blinkit Dashboard](Dashboard-Screenshots/background%20kpi.png)
+### Full Dashboard Overview
+![Full Dashboard](Dashboard-Screenshots/Blinkit-Full-Dashboard.png)
+
+### Interactive Dashboard – View 1
+![Filtered View 1](Dashboard-Screenshots/Blinkit-Filtered-View-1.png)
+
+### Interactive Dashboard – View 2
+![Filtered View 2](Dashboard-Screenshots/Blinkit-Filtered-View-2.png)
 
 ## Project Overview
 
